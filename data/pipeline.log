@@ -1,0 +1,62 @@
+[2025-11-12 22:45:39] 🔍 Processing raw file: crypto_data_20251111_223208.csv
+[2025-11-12 22:45:39] 📄 Loaded 10 rows from crypto_data_20251111_223208.csv
+[2025-11-12 22:45:39] 🧮 Derived metric computed: price_to_volume_ratio
+[2025-11-12 22:45:39] 🧮 Derived metric computed: market_share_percent
+[2025-11-12 22:45:39] ❌ Missing columns: ['name']
+[2025-11-12 22:45:39] ⚠️ Skipping crypto_data_20251111_223208.csv: schema validation failed after transformation.
+[2025-11-12 22:45:39] 🔍 Processing raw file: crypto_data_20251111_223426.csv
+[2025-11-12 22:45:39] 📄 Loaded 10 rows from crypto_data_20251111_223426.csv
+[2025-11-12 22:45:39] 🧮 Derived metric computed: price_to_volume_ratio
+[2025-11-12 22:45:39] 🧮 Derived metric computed: market_share_percent
+[2025-11-12 22:45:39] ❌ Missing columns: ['name']
+[2025-11-12 22:45:39] ⚠️ Skipping crypto_data_20251111_223426.csv: schema validation failed after transformation.
+[2025-11-12 22:45:39] 🔍 Processing raw file: crypto_data_20251111_223911.csv
+[2025-11-12 22:45:39] 📄 Loaded 1000 rows from crypto_data_20251111_223911.csv
+[2025-11-12 22:45:39] 🧮 Derived metric computed: price_to_volume_ratio
+[2025-11-12 22:45:39] 🧮 Derived metric computed: market_share_percent
+[2025-11-12 22:45:39] ❌ Missing columns: ['name']
+[2025-11-12 22:45:39] ⚠️ Skipping crypto_data_20251111_223911.csv: schema validation failed after transformation.
+[2025-11-12 22:45:39] 🔍 Processing raw file: crypto_data_20251112_221636.csv
+[2025-11-12 22:45:39] 📄 Loaded 1000 rows from crypto_data_20251112_221636.csv
+[2025-11-12 22:45:39] 🧮 Derived metric computed: price_to_volume_ratio
+[2025-11-12 22:45:39] 🧮 Derived metric computed: market_share_percent
+[2025-11-12 22:45:39] ❌ Missing columns: ['name']
+[2025-11-12 22:45:39] ⚠️ Skipping crypto_data_20251112_221636.csv: schema validation failed after transformation.
+[2025-11-12 22:45:39] 🔍 Processing raw file: crypto_data_20251112_224521.csv
+[2025-11-12 22:45:39] 📄 Loaded 1000 rows from crypto_data_20251112_224521.csv
+[2025-11-12 22:45:39] 🧮 Derived metric computed: price_to_volume_ratio
+[2025-11-12 22:45:39] 🧮 Derived metric computed: market_share_percent
+[2025-11-12 22:45:39] 💾 Transformed file saved: C:\Users\upmn2\Desktop\CODE1\etl_pipeline_project\data\processed\transformed_crypto_data_20251112_224521_20251112_224539.csv
+[2025-11-12 22:45:39] ✅ crypto_data_20251112_224521.csv marked as processed.
+[2025-11-12 22:45:39] 🎉 All new raw files transformed successfully.
+[2025-11-15 23:37:10] 🔍 Processing raw file: crypto_data_20251111_223208.csv
+[2025-11-15 23:37:10] 📄 Loaded 10 rows from crypto_data_20251111_223208.csv
+[2025-11-15 23:37:10] ❌ Transformation failed: 'list' object has no attribute 'items'
+[2025-11-15 23:40:01] 🔍 Processing raw file: crypto_data_20251111_223208.csv
+[2025-11-15 23:40:01] 📄 Loaded 10 rows from crypto_data_20251111_223208.csv
+[2025-11-15 23:40:01] ⚠️ crypto_data_20251111_223208.csv: Missing column 'name' → added default value.
+[2025-11-15 23:40:02] 💾 Saved transformed file: C:\Users\upmn2\Desktop\CODE1\etl_pipeline_project\data\processed\transformed_crypto_data_20251111_223208_20251115_234002.csv
+[2025-11-15 23:40:02] 🔍 Processing raw file: crypto_data_20251111_223426.csv
+[2025-11-15 23:40:02] 📄 Loaded 10 rows from crypto_data_20251111_223426.csv
+[2025-11-15 23:40:02] ⚠️ crypto_data_20251111_223426.csv: Missing column 'name' → added default value.
+[2025-11-15 23:40:02] 💾 Saved transformed file: C:\Users\upmn2\Desktop\CODE1\etl_pipeline_project\data\processed\transformed_crypto_data_20251111_223426_20251115_234002.csv
+[2025-11-15 23:40:02] 🔍 Processing raw file: crypto_data_20251111_223911.csv
+[2025-11-15 23:40:02] 📄 Loaded 1000 rows from crypto_data_20251111_223911.csv
+[2025-11-15 23:40:02] ⚠️ crypto_data_20251111_223911.csv: Missing column 'name' → added default value.
+[2025-11-15 23:40:02] 💾 Saved transformed file: C:\Users\upmn2\Desktop\CODE1\etl_pipeline_project\data\processed\transformed_crypto_data_20251111_223911_20251115_234002.csv
+[2025-11-15 23:40:02] 🔍 Processing raw file: crypto_data_20251112_221636.csv
+[2025-11-15 23:40:02] 📄 Loaded 1000 rows from crypto_data_20251112_221636.csv
+[2025-11-15 23:40:02] ⚠️ crypto_data_20251112_221636.csv: Missing column 'name' → added default value.
+[2025-11-15 23:40:02] 💾 Saved transformed file: C:\Users\upmn2\Desktop\CODE1\etl_pipeline_project\data\processed\transformed_crypto_data_20251112_221636_20251115_234002.csv
+[2025-11-15 23:40:02] 🔍 Processing raw file: crypto_data_20251115_225056.csv
+[2025-11-15 23:40:02] 📄 Loaded 1000 rows from crypto_data_20251115_225056.csv
+[2025-11-15 23:40:02] 💾 Saved transformed file: C:\Users\upmn2\Desktop\CODE1\etl_pipeline_project\data\processed\transformed_crypto_data_20251115_225056_20251115_234002.csv
+[2025-11-15 23:40:02] 🔍 Processing raw file: crypto_data_20251115_225253.csv
+[2025-11-15 23:40:02] 📄 Loaded 1000 rows from crypto_data_20251115_225253.csv
+[2025-11-15 23:40:02] 💾 Saved transformed file: C:\Users\upmn2\Desktop\CODE1\etl_pipeline_project\data\processed\transformed_crypto_data_20251115_225253_20251115_234002.csv
+[2025-11-15 23:40:02] 🔍 Processing raw file: crypto_data_20251115_233710.csv
+[2025-11-15 23:40:02] 📄 Loaded 1000 rows from crypto_data_20251115_233710.csv
+[2025-11-15 23:40:02] 💾 Saved transformed file: C:\Users\upmn2\Desktop\CODE1\etl_pipeline_project\data\processed\transformed_crypto_data_20251115_233710_20251115_234002.csv
+[2025-11-15 23:40:02] 🔍 Processing raw file: crypto_data_20251115_234001.csv
+[2025-11-15 23:40:02] 📄 Loaded 1000 rows from crypto_data_20251115_234001.csv
+[2025-11-15 23:40:02] 💾 Saved transformed file: C:\Users\upmn2\Desktop\CODE1\etl_pipeline_project\data\processed\transformed_crypto_data_20251115_234001_20251115_234002.csv

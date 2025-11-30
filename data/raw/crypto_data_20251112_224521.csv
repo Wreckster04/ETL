@@ -1,0 +1,1001 @@
+id,symbol,name,current_price,market_cap,total_volume
+bitcoin,btc,Bitcoin,101572.0,2026970993043,59941824323.0
+ethereum,eth,Ethereum,3403.81,410828813986,31549205778.0
+tether,usdt,Tether,0.999998,183483179881,99897406895.0
+ripple,xrp,XRP,2.34,140578842341,4108704748.0
+binancecoin,bnb,BNB,945.15,130125272627,1697679781.0
+solana,sol,Solana,152.9,84688469239,5922411795.0
+usd-coin,usdc,USDC,0.999805,75847874822,12689113942.0
+staked-ether,steth,Lido Staked Ether,3403.81,29355960279,67440511.0
+tron,trx,TRON,0.295569,27968763853,725221499.0
+dogecoin,doge,Dogecoin,0.169145,25687086954,1755493121.0
+cardano,ada,Cardano,0.546044,20023083726,1006925707.0
+figure-heloc,figr_heloc,Figure Heloc,1.011,13719854665,1350757.0
+wrapped-steth,wsteth,Wrapped stETH,4147.79,13586981509,25172796.0
+wrapped-bitcoin,wbtc,Wrapped Bitcoin,101454.0,12879264366,262478436.0
+wrapped-beacon-eth,wbeth,Wrapped Beacon ETH,3682.58,12018095621,10165828.0
+whitebit,wbt,WhiteBIT Coin,54.21,11621162616,104929017.0
+chainlink,link,Chainlink,15.17,10569779711,802741067.0
+hyperliquid,hype,Hyperliquid,38.52,10420068945,467849304.0
+bitcoin-cash,bch,Bitcoin Cash,509.64,10171488773,284247754.0
+usds,usds,USDS,0.999838,9172281392,4941682.0
+binance-bridged-usdt-bnb-smart-chain,bsc-usd,Binance Bridged USDT (BNB Smart Chain),1.001,8982712303,2074015805.0
+stellar,xlm,Stellar,0.277773,8930799867,187538760.0
+wrapped-eeth,weeth,Wrapped eETH,3678.62,8896727085,3340599.0
+ethena-usde,usde,Ethena USDe,0.99885,8324439955,237854028.0
+leo-token,leo,LEO Token,9.01,8307012798,802846.0
+weth,weth,WETH,3404.43,8217644380,282158366.0
+hedera-hashgraph,hbar,Hedera,0.175322,7458489970,298039912.0
+zcash,zec,Zcash,453.05,7414996684,1705412105.0
+coinbase-wrapped-btc,cbbtc,Coinbase Wrapped BTC,101574.0,7411366911,493663128.0
+litecoin,ltc,Litecoin,95.98,7325255500,841169058.0
+sui,sui,Sui,1.97,7257280499,724602382.0
+monero,xmr,Monero,389.21,7178477565,201981296.0
+avalanche-2,avax,Avalanche,16.76,7162076897,441483720.0
+shiba-inu,shib,Shiba Inu,9.54e-06,5629940617,155663789.0
+the-open-network,ton,Toncoin,2.01,5013824641,129260380.0
+uniswap,uni,Uniswap,7.73,4886019375,1380661159.0
+polkadot,dot,Polkadot,2.91,4757385005,296485635.0
+dai,dai,Dai,0.999114,4562421513,109718986.0
+ethena-staked-usde,susde,Ethena Staked USDe,1.2,4551994049,50746455.0
+crypto-com-chain,cro,Cronos,0.124001,4482285778,20200098.0
+canton-network,cc,Canton,0.124492,4336751293,60993617.0
+memecore,m,MemeCore,2.45,4176110552,12117514.0
+mantle,mnt,Mantle,1.26,4136522832,93196216.0
+world-liberty-financial,wlfi,World Liberty Financial,0.141337,3852182311,259252488.0
+usdt0,usdt0,USDT0,0.999828,3793784075,203229902.0
+susds,susds,sUSDS,1.083,3737157088,99292859.0
+bittensor,tao,Bittensor,353.66,3402161304,221687415.0
+near,near,NEAR Protocol,2.5,3200936397,400427730.0
+internet-computer,icp,Internet Computer,5.88,3180621254,465872746.0
+paypal-usd,pyusd,PayPal USD,0.999507,3116206349,181643135.0
+aave,aave,Aave,204.39,3099477437,415768748.0
+bitget-token,bgb,Bitget Token,4.08,2854673490,71744666.0
+usd1-wlfi,usd1,USD1,0.999177,2847487826,246306280.0
+okb,okb,OKB,121.92,2560280199,42207129.0
+c1usd,c1usd,Currency One USD,1.0,2550261100,500458.0
+blackrock-usd-institutional-digital-liquidity-fund,buidl,BlackRock USD Institutional Digital Liquidity Fund,1.0,2524262248,0.0
+pump-fun,pump,Pump.fun,0.00410482,2418805658,369937479.0
+pepe,pepe,Pepe,5.7e-06,2397610475,270033946.0
+ethereum-classic,etc,Ethereum Classic,15.23,2349506459,84993251.0
+ethena,ena,Ethena,0.308239,2294723288,283889671.0
+aster-2,aster,Aster,1.11,2235166963,991875467.0
+jito-staked-sol,jitosol,Jito Staked SOL,189.71,2212966306,34610032.0
+tether-gold,xaut,Tether Gold,4167.56,2176851162,308221614.0
+aptos,apt,Aptos,3.01,2174029873,325066911.0
+falcon-finance,usdf,Falcon USD,0.998615,2109209223,403564.0
+binance-peg-weth,weth,Binance-Peg WETH,3406.37,2055552792,67844996.0
+jupiter-perpetuals-liquidity-provider-token,jlp,Jupiter Perpetuals Liquidity Provider Token,4.96,2043822579,63280490.0
+ondo-finance,ondo,Ondo,0.636035,2011187079,68796929.0
+wrapped-solana,sol,Wrapped SOL,152.82,1977651266,835918959.0
+pi-network,pi,Pi Network,0.221208,1839961802,24147483.0
+polygon-ecosystem-token,pol,POL (ex-MATIC),0.169091,1784826108,81446569.0
+worldcoin-wld,wld,Worldcoin,0.751677,1711823175,134540782.0
+htx-dao,htx,HTX DAO,1.81e-06,1685477601,23409070.0
+kucoin-shares,kcs,KuCoin,12.83,1667246020,8321688.0
+usdtb,usdtb,USDtb,0.999147,1532817514,164435.0
+algorand,algo,Algorand,0.171469,1509755232,72386384.0
+filecoin,fil,Filecoin,2.11,1508937897,455596735.0
+official-trump,trump,Official Trump,7.42,1485771364,676311065.0
+rocket-pool-eth,reth,Rocket Pool ETH,3908.22,1483761538,9631969.0
+hash-2,hash,Provenance Blockchain,0.02874418,1466201222,4074.19
+arbitrum,arb,Arbitrum,0.260468,1439148515,195877008.0
+vechain,vet,VeChain,0.01650724,1421813623,60606575.0
+binance-staked-sol,bnsol,Binance Staked SOL,165.41,1407158989,1987700.0
+pax-gold,paxg,PAX Gold,4185.31,1395245427,171472153.0
+cosmos,atom,Cosmos Hub,2.9,1385944690,70175962.0
+gatechain-token,gt,Gate,11.42,1341805164,4621883.0
+sky,sky,Sky,0.057942,1332844847,43380028.0
+bfusd,bfusd,BFUSD,0.999821,1319764722,9341492.0
+kinetic-staked-hype,khype,Kinetiq Staked HYPE,38.72,1300290180,29129964.0
+story-2,ip,Story,4.0,1296952119,72998037.0
+binance-bridged-usdc-bnb-smart-chain,usdc,Binance Bridged USDC (BNB Smart Chain),0.999289,1288369723,330775364.0
+syrupusdt,syrupusdt,syrupUSDT,1.1,1283895551,439895.0
+kaspa,kas,Kaspa,0.04770157,1277704168,46961556.0
+wbnb,wbnb,Wrapped BNB,945.47,1264586366,480815291.0
+kelp-dao-restaked-eth,rseth,Kelp DAO Restaked ETH,3602.07,1224399062,1800435.0
+syrupusdc,syrupusdc,syrupUSDC,1.14,1220342240,4535978.0
+ignition-fbtc,fbtc,Function FBTC,101538.0,1217086630,435748.0
+render-token,render,Render,2.32,1205885591,127378218.0
+lombard-staked-btc,lbtc,Lombard Staked BTC,101571.0,1196129860,7783917.0
+flare-networks,flr,Flare,0.01523247,1194011066,5970467.0
+quant-network,qnt,Quant,81.24,1181495699,15982022.0
+liquid-staked-ethereum,lseth,Liquid Staked ETH,3671.13,1155540934,179633.0
+nexo,nexo,NEXO,1.085,1081611706,8387085.0
+sei-network,sei,Sei,0.170637,1067030896,120188736.0
+jupiter-exchange-solana,jup,Jupiter,0.331384,1066779881,44562067.0
+global-dollar,usdg,Global Dollar,0.999861,1066164479,31490234.0
+morpho,morpho,Morpho,2.0,1053760916,23033065.0
+ripple-usd,rlusd,Ripple USD,0.999926,1050596226,120821293.0
+xdce-crowd-sale,xdc,XDC Network,0.05917,1049396213,32159176.0
+aerodrome-finance,aero,Aerodrome Finance,1.16,1043506046,166334181.0
+renzo-restaked-eth,ezeth,Renzo Restaked ETH,3619.49,1037879727,3921792.0
+solv-btc,solvbtc,Solv Protocol BTC,101413.0,1022708021,255426.0
+hashnote-usyc,usyc,Circle USYC,1.11,1014509713,3415.62
+bonk,bonk,Bonk,1.206e-05,993194943,124106005.0
+first-digital-usd,fdusd,First Digital USD,0.996204,979979209,518703840.0
+pudgy-penguins,pengu,Pudgy Penguins,0.01424854,898091167,169892776.0
+mantle-staked-ether,meth,Mantle Staked Ether,3666.6,850532451,2829181.0
+pancakeswap-token,cake,PancakeSwap,2.45,829110331,126304415.0
+fetch-ai,fet,Artificial Superintelligence Alliance,0.315966,826376475,204655361.0
+immutable-x,imx,Immutable,0.418468,822430876,25070190.0
+virtual-protocol,virtual,Virtuals Protocol,1.25,821922352,31301654.0
+arbitrum-bridged-wbtc-arbitrum-one,wbtc,Arbitrum Bridged WBTC (Arbitrum One),101527.0,820948321,159714189.0
+dash,dash,Dash,63.98,800460852,234747919.0
+ousg,ousg,OUSG,113.26,783485482,0.0
+rain,rain,Rain,0.00329934,782997666,3248760.0
+clbtc,clbtc,clBTC,100414.0,777959886,330.15
+superstate-short-duration-us-government-securities-fund-ustb,ustb,Superstate Short Duration U.S. Government Securities Fund (USTB),10.89,775213329,0.0
+celestia,tia,Celestia,0.914277,767165644,87958139.0
+fasttoken,ftn,Fasttoken,1.75,757221799,2218210.0
+optimism,op,Optimism,0.397323,755517421,102797622.0
+injective-protocol,inj,Injective,7.31,732312968,119595414.0
+jupiter-staked-sol,jupsol,Jupiter Staked SOL,175.58,730208930,8820659.0
+blockstack,stx,Stacks,0.402547,727282002,19474187.0
+lido-dao,ldo,Lido DAO,0.790476,704767276,81609547.0
+stakewise-v3-oseth,oseth,StakeWise Staked ETH,3546.04,692209185,545647.0
+ondo-us-dollar-yield,usdy,Ondo US Dollar Yield,1.11,689786537,351267.0
+the-graph,grt,The Graph,0.063037,667106530,24927111.0
+cgeth-hashkey-cloud,cgeth.hashkey,cgETH Hashkey Cloud,3284.93,656753748,10.46
+curve-dao-token,crv,Curve DAO,0.451403,643783218,139373164.0
+starknet,strk,Starknet,0.13744,628381891,263228318.0
+tezos,xtz,Tezos,0.579384,617688843,21334309.0
+beldex,bdx,Beldex,0.082382,616074864,9431504.0
+l2-standard-bridged-weth-base,weth,L2 Standard Bridged WETH (Base),3402.85,609324225,947224157.0
+tbtc,tbtc,tBTC,101394.0,605368067,24580786.0
+spx6900,spx,SPX6900,0.637158,595293546,24254011.0
+polygon-pos-bridged-dai-polygon-pos,dai,Polygon PoS Bridged DAI (Polygon POS),0.999754,593998175,64336332.0
+doublezero,2z,DoubleZero,0.168649,585769236,20241869.0
+usdai,usdai,USDai,1.005,580491813,3026524.0
+bridged-usdc-polygon-pos-bridge,usdc.e,Polygon Bridged USDC (Polygon PoS),0.999801,580105257,21904647.0
+newton-project,ab,AB,0.00670478,579258089,4670470.0
+msol,msol,Marinade Staked SOL,204.26,574900759,6783021.0
+floki,floki,FLOKI,5.946e-05,574755910,54948909.0
+iota,iota,IOTA,0.137679,570297887,15776074.0
+kaia,kaia,Kaia,0.097005,569388696,28086232.0
+pyth-network,pyth,Pyth Network,0.09883,569209241,29573996.0
+soon-2,soon,SOON,2.03,568867567,35512822.0
+decred,dcr,Decred,33.12,565394709,39434501.0
+usual-usd,usd0,Usual USD,0.998626,546847423,5883640.0
+arbitrum-bridged-weth-arbitrum-one,weth,Arbitrum Bridged WETH (Arbitrum One),3404.42,543003469,385305650.0
+ether-fi-liquid-eth,liquideth,Ether.Fi Liquid ETH,3612.4,535274718,17299.41
+sonic-3,s,Sonic,0.140742,534149887,103090368.0
+ether-fi,ethfi,Ether.fi,0.932587,527078515,59062473.0
+stader-ethx,ethx,Stader ETHx,3656.64,524490656,79416.0
+gteth,gteth,GTETH,3393.65,524285901,782036.0
+ethereum-name-service,ens,Ethereum Name Service,13.75,521011994,38358691.0
+mantle-bridged-usdt-mantle,usdt,Mantle Bridged USDT (Mantle),0.996057,510005433,1571213.0
+the-sandbox,sand,The Sandbox,0.194223,506977372,50225266.0
+syrup,syrup,Maple Finance,0.441025,501181309,29934816.0
+trust-wallet-token,twt,Trust Wallet,1.19,498126138,23466184.0
+conflux-token,cfx,Conflux,0.095952,495678775,123079922.0
+true-usd,tusd,TrueUSD,0.997252,493293516,10426258.0
+plasma,xpl,Plasma,0.254692,481322044,186846813.0
+myx-finance,myx,MYX Finance,2.46,468519759,35967007.0
+bitcoin-cash-sv,bsv,Bitcoin SV,23.28,466045829,10099853.0
+bittorrent,btt,BitTorrent,4.72238e-07,465519267,10556982.0
+steakhouse-usdc-morpho-vault,steakusdc,Steakhouse USDC Morpho Vault,1.11,459515877,0.0
+coinbase-wrapped-staked-eth,cbeth,Coinbase Wrapped Staked ETH,3744.23,457442599,4419058.0
+ether-fi-staked-eth,eeth,ether.fi Staked ETH,3399.48,457152248,2040.03
+dogwifcoin,wif,dogwifhat,0.451259,451939735,122092687.0
+sweth,sweth,Swell Ethereum,3723.65,451512281,72619.0
+theta-token,theta,Theta Network,0.448548,449541703,26177006.0
+gala,gala,GALA,0.00962124,449127127,72840881.0
+jasmycoin,jasmy,JasmyCoin,0.00918909,445734810,20703300.0
+sbtc-2,sbtc,sBTC,101698.0,445568695,75012.0
+gho,gho,GHO,0.999364,437846222,8106816.0
+flow,flow,Flow,0.268234,435517434,10877251.0
+pendle,pendle,Pendle,2.6,435211849,50124191.0
+binance-peg-dogecoin,doge,Binance-Peg Dogecoin,0.169184,434977190,2148412.0
+bitcoin-avalanche-bridged-btc-b,btc.b,Avalanche Bridged BTC (Avalanche),101850.0,429950903,42451863.0
+sun-token,sun,Sun Token,0.02231934,428024113,22903116.0
+vaulta,a,Vaulta,0.266124,427019174,45925142.0
+benqi-liquid-staked-avax,savax,BENQI Liquid Staked AVAX,20.65,424041331,2320976.0
+decentraland,mana,Decentraland,0.219448,421323748,27818213.0
+helium,hnt,Helium,2.24,417679693,7483272.0
+eutbl,eutbl,Spiko EU T-Bills Money Market Fund,1.21,417632353,0.0
+usdb,usdb,USDB,0.997065,404844958,564432.0
+wrapped-hype,whype,Wrapped HYPE,38.54,404094456,156998669.0
+raydium,ray,Raydium,1.5,402746932,80736584.0
+usdd,usdd,USDD,0.999767,401043121,4482583.0
+merlin-chain,merl,Merlin Chain,0.378995,398544323,28552212.0
+apenft,nft,AINFT,3.99383e-07,395657317,31906187.0
+arbitrum-bridged-wrapped-eeth,weeth,Arbitrum Bridged Wrapped eETH (Arbitrum),3676.47,378373325,420840.0
+mimblewimblecoin,mwc,MimbleWimbleCoin,34.22,376258874,126758.0
+concordium,ccd,Concordium,0.03194871,374841484,1025445.0
+aethir,ath,Aethir,0.02441336,367071059,20756730.0
+polygon-pos-bridged-weth-polygon-pos,weth,Polygon PoS Bridged WETH (Polygon POS),3407.93,365977944,13018179.0
+just,jst,JUST,0.03672004,363484679,18845750.0
+ribbita-by-virtuals,tibbir,Ribbita by Virtuals,0.357197,357373505,17211234.0
+astherus-staked-bnb,asbnb,Aster Staked BNB,996.2,353784599,589179.0
+neo,neo,NEO,4.95,350016315,23667738.0
+zksync,zk,ZKsync,0.04820991,349473718,74814681.0
+dexe,dexe,DeXe,6.08,347408013,4458246.0
+ape-and-pepe,apepe,Ape and Pepe,1.64e-06,345563522,24637351.0
+frax-ether,frxeth,Frax Ether,3352.27,344090477,1255043.0
+olympus,ohm,Olympus,20.84,341212383,271964.0
+mantle-restaked-eth,cmeth,Mantle Restaked ETH,3666.91,338641079,8521854.0
+apecoin,ape,ApeCoin,0.370264,336908512,27936942.0
+lorenzo-wrapped-bitcoin,enzobtc,Lorenzo Wrapped Bitcoin,110649.0,333832849,3.14
+unit-bitcoin,ubtc,Unit Bitcoin,101737.0,332747478,81656015.0
+walrus-2,wal,Walrus,0.218885,331670165,19722297.0
+chiliz,chz,Chiliz,0.0321926,325636774,28772322.0
+eigenlayer,eigen,EigenCloud (prev. EigenLayer),0.742627,325213597,68061531.0
+vision-3,vsn,Vision,0.096183,324687161,2186733.0
+swissborg,borg,SwissBorg,0.330546,323727536,752912.0
+compound-governance-token,comp,Compound,33.48,322915168,31013797.0
+kinesis-gold,kau,Kinesis Gold,134.78,321101046,440434.0
+zebec-network,zbcn,Zebec Network,0.00335387,318188964,15707364.0
+kinetiq-earn-vault,vkhype,Kinetiq Earn Vault,39.04,317868570,769021.0
+arweave,ar,Arweave,4.82,316925900,90326467.0
+gnosis,gno,Gnosis,119.78,316517586,8036295.0
+humanity,h,Humanity,0.172582,315400530,36846688.0
+binance-peg-busd,busd,Binance-Peg BUSD,0.999651,311450215,3546308.0
+ethena-staked-ena,sena,Ethena Staked ENA,0.319795,305501475,760979.0
+basic-attention-token,bat,Basic Attention,0.201638,302585844,36052174.0
+instadapp,fluid,Fluid,3.85,299285257,5317433.0
+wormhole,w,Wormhole,0.060461,296998161,38812991.0
+origintrail,trac,OriginTrail,0.591403,296728537,4002125.0
+euro-coin,eurc,EURC,1.16,296537978,28519180.0
+satoshi-stablecoin,satusd,Satoshi Stablecoin,0.99519,296387861,19288.48
+falcon-finance-ff,ff,Falcon Finance,0.124492,291211985,44858234.0
+frax,frax,Legacy Frax Dollar,0.994336,289099455,2251946.0
+1inch,1inch,1INCH,0.205628,288753047,28956234.0
+telcoin,tel,Telcoin,0.00305647,288094090,2325019.0
+jito-governance-token,jto,Jito,0.709795,284402723,35762295.0
+reserve-protocol-eth-plus,eth+,ETHPlus,3598.19,283521457,1098792.0
+ecash,xec,eCash,1.404e-05,280202714,7776940.0
+wrapped-ether-mantle-bridge,weth,Mantle Bridged WETH (Mantle),3391.87,280007050,4056888.0
+treehouse-eth,teth,Treehouse ETH,4168.47,279683064,454060.0
+usx,usx,USX,1.0,277772078,2378670.0
+fartcoin,fartcoin,Fartcoin,0.27667,277531830,87277882.0
+zero-gravity,0g,0G,1.3,276682746,60738866.0
+mocaverse,moca,Moca Network,0.03869059,275590590,7335630.0
+crvusd,crvusd,crvUSD,1.001,272964253,48348163.0
+thorchain,rune,THORChain,0.767232,269523363,49544685.0
+elrond-erd-2,egld,MultiversX,9.28,267401345,11949370.0
+havven,snx,Synthetix,0.774078,267000620,42932866.0
+drift-staked-sol,dsol,Drift Staked SOL,176.56,261524920,323986.0
+loaded-lions,lion,Loaded Lions,0.0085182,261335209,814324.0
+reserve-rights-token,rsr,Reserve Rights,0.00419088,257223198,19866497.0
+wemix-token,wemix,WEMIX,0.548491,252277055,4223255.0
+polygon-bridged-wbtc-polygon-pos,wbtc,Polygon Bridged WBTC (Polygon POS),101505.0,251789825,5182825.0
+dydx-chain,dydx,dYdX,0.305193,249243112,17604144.0
+zora,zora,Zora,0.055376,247885473,47791745.0
+savings-dai,sdai,Savings Dai,1.17,245236091,121033.0
+undeads-games,uds,Undeads Games,2.38,242451536,1641759.0
+cheems-token,cheems,Cheems Token,1.19e-06,241983036,1443729.0
+golem,glm,Golem,0.240361,240100977,21672983.0
+staked-frax-ether,sfrxeth,Staked Frax Ether,3823.19,238426260,135848.0
+resolv-usr,usr,Resolv USR,0.999838,237106215,1948128.0
+zano,zano,Zano,15.8,236225115,1576672.0
+chain-2,xcn,Onyxcoin,0.00653446,236081444,12477594.0
+fidelity-digital-interest-token,fdit,Fidelity Digital Interest Token,1.0,235380681,0.0
+bybit-staked-sol,bbsol,Bybit Staked SOL,171.03,234936464,2256455.0
+meteora,met,Meteora,0.488693,233192256,256733406.0
+atomone,atone,AtomOne,1.87,231832690,47272.0
+ibc-bridged-usdc,usdc.n,Noble USDC,0.957823,230538893,1430378.0
+compound-wrapped-btc,cwbtc,cWBTC,2042.96,229768116,0.0
+amp-token,amp,Amp,0.00273327,229723004,46179265.0
+livepeer,lpt,Livepeer,4.91,228836310,31188047.0
+blockchain-capital,bcap,Blockchain Capital,24.62,224334116,0.0
+nano,xno,Nano,1.64,222261494,33031305.0
+wrapped-avax,wavax,Wrapped AVAX,16.76,221145756,176777456.0
+usda-2,usda,USDa,0.991188,220759787,421562.0
+axie-infinity,axs,Axie Infinity,1.32,220725080,31398312.0
+openeden-open-dollar,usdo,OpenEden OpenDollar,1.0,219519846,763.92
+beam-2,beam,Beam,0.00422188,217023553,7389275.0
+based-brett,brett,Brett,0.02153917,214204240,22752825.0
+zencash,zen,Horizen,12.09,213245409,74461177.0
+railgun,rail,Railgun,3.7,212686864,3697718.0
+linea,linea,Linea,0.01311635,208651336,166219426.0
+solv-protocol-solvbtc-bbn,xsolvbtc,Solv Protocol Staked BTC,101651.0,207519289,30632.0
+coredaoorg,core,Core,0.203177,207142127,20433293.0
+toshi,toshi,Toshi,0.0004915,206843015,20629879.0
+berachain-bera,bera,Berachain,1.55,205705321,24159191.0
+creditcoin-2,ctc,Creditcoin,0.400328,202481425,8616912.0
+midas-msyrupusdp,msyrupusdp,Midas msyrupUSDp,1.011,202215326,0.0
+btse-token,btse,BTSE Token,1.24,201080309,3882730.0
+cap-usd,cusd,Cap USD,1.001,200990852,39164.0
+ronin,ron,Ronin,0.277631,200221910,4121345.0
+kaito,kaito,KAITO,0.82616,199798722,12638131.0
+compounding-open-dollar,cusdo,Compounding OpenDollar,1.03,198479944,636261.0
+kinesis-silver,kag,Kinesis Silver,53.28,197794232,2440404.0
+resolv-wstusr,wstusr,Resolv wstUSR,1.12,197099437,2644639.0
+aioz-network,aioz,AIOZ Network,0.162322,196401944,8497717.0
+mx-token,mx,MX,2.12,196036269,24869610.0
+kamino,kmno,Kamino,0.0605,195663151,17581421.0
+qtum,qtum,Qtum,1.84,195475592,24613745.0
+legacy-token,lgct,Legacy Token,1.78,192538738,5275752.0
+reallink,real,RealLink,0.064158,191405680,20816242.0
+kusama,ksm,Kusama,11.0,190896754,14013021.0
+tradable-na-rent-financing-platform-sstn,pc0000031,Tradable NA Rent Financing Platform SSTN,1.0,189500000,0.0
+universal-btc,unibtc,Universal BTC,100882.0,189265953,376403.0
+superfarm,super,SuperVerse,0.295945,188848727,8946780.0
+kraken-wrapped-btc,kbtc,Kraken Wrapped BTC,101963.0,187535054,357392.0
+terra-luna,lunc,Terra Luna Classic,3.388e-05,186831924,12312213.0
+standx-dusd,dusd,StandX DUSD,1.002,186043623,79366265.0
+lombard-protocol,bard,Lombard,0.816443,183651404,20880326.0
+sahara-ai,sahara,Sahara AI,0.077213,183573322,18743376.0
+ecoreal-estate,ecoreal,Ecoreal Estate,0.323949,183555557,282677.0
+sosovalue,soso,SoSoValue,0.663722,182300231,10095550.0
+cronos-bridged-usdc-cronos,usdc,Cronos Bridged USDC (Cronos),1.011,181442979,1464658.0
+prometeus,prom,Prom,9.79,178353555,15647965.0
+layerzero,zro,LayerZero,1.61,177934699,50462815.0
+sky-coin,xso,Sky Coin,0.00017786,177862561,1.43
+ai-companions,aic,AI Companions,0.178244,177613110,4477023.0
+mina-protocol,mina,Mina Protocol,0.139528,177058054,45539632.0
+0x,zrx,0x Protocol,0.205561,174726976,36023115.0
+akash-network,akt,Akash Network,0.612925,172783584,8286797.0
+dog-go-to-the-moon-rune,dog,Dog (Bitcoin),0.00172619,172701909,7725309.0
+theta-fuel,tfuel,Theta Fuel,0.02398298,171309664,10415055.0
+safepal,sfp,SafePal,0.34123,171032667,2902353.0
+four,form,Four,0.444907,170495517,20427310.0
+bitmart-token,bmx,BitMart,0.499506,169757583,6036059.0
+slash-vision-labs,svl,Slash Vision Labs,0.03433266,169645625,481649.0
+eos,eos,EOS,0.26672,169517643,789436.0
+binance-peg-sol,sol,Binance-Peg SOL,153.0,168523463,5082024.0
+origin-ether,oeth,Origin Ether,3402.42,168065798,867260.0
+chainopera-ai,coai,ChainOpera AI,0.85154,167926806,39324982.0
+axelar,axl,Axelar,0.155491,166562175,10193491.0
+giggle-fund,giggle,Giggle Fund,164.42,166005539,171611735.0
+useless-3,useless,Useless Coin,0.165638,165668253,41498166.0
+astherus-usdf,usdf,Aster USDF,0.998615,165170661,319501.0
+arkham,arkm,Arkham,0.318528,164154766,36018984.0
+convex-finance,cvx,Convex Finance,2.0,163907422,9684785.0
+deep,deep,DeepBook,0.065405,163520395,18015100.0
+yearn-finance,yfi,yearn.finance,4787.2,162550012,16781929.0
+movement,move,Movement,0.058073,162397638,18806486.0
+rekt-4,rekt,Rekt,3.86184e-07,162282432,1567772.0
+bianrensheng,币安人生,币安人生 (BinanceLife),0.161991,161740484,10415402.0
+keeta,kta,Keeta,0.36922,161658177,6347341.0
+bnb48-club-token,koge,KOGE,48.08,161351595,375464536.0
+gas,gas,Gas,2.45,159539381,12955335.0
+digibyte,dgb,DigiByte,0.00888385,159425714,5544801.0
+non-playable-coin,npc,Non-Playable Coin,0.01979031,158785485,12065918.0
+nxm,nxm,Nexus Mutual,81.98,158316501,0.0
+ravencoin,rvn,Ravencoin,0.00989031,156369490,12020026.0
+kite-2,kite,Kite,0.086773,156286644,163794788.0
+infinifi-usd,iusd,InfiniFi USD,0.999715,155246636,36192.0
+midas-mf-one,mf-one,Midas mF-ONE,1.053,155094728,0.0
+tokenize-xchange,tkx,Tokenize Xchange,1.93,154117033,6591.03
+kava,kava,Kava,0.140367,152217150,8788582.0
+nervos-network,ckb,Nervos Network,0.00319203,152012292,8530748.0
+uchain-2,ucn,UCHAIN,1519.02,151802553,8434420.0
+bridged-usd-coin-starkgate,usdc,StarkGate Bridged USDC (Starknet),0.999726,151375411,14943740.0
+oasis-network,rose,Oasis,0.02006304,150770321,14800415.0
+shuffle-2,shfl,Shuffle,0.435322,150728785,554501.0
+aia,aia,DeAgentAI,1.51,150090714,26643740.0
+gusd,gusd,GUSD,0.999644,149817675,9669810.0
+susdai,susdai,Staked USDai,1.047,148063590,528383.0
+plume,plume,Plume,0.04687957,147695392,28533834.0
+ether-fi-staked-btc,ebtc,Ether.fi Staked BTC,101476.0,147320008,458375.0
+build-on,b,BUILDon,0.147136,147172551,9512728.0
+gmt-token,gomining,GoMining Token,0.361879,147041326,9996561.0
+meta-2-2,meta,MetaDAO,6.56,145627683,8309389.0
+polygon-bridged-weeth-katana,weeth,Polygon Bridged weETH (Katana),3661.74,145459967,128094.0
+aleo,aleo,ALEO,0.225392,145298839,5539641.0
+phantom-staked-sol,psol,Phantom Staked SOL,159.06,144903961,527263.0
+conscious-token,conscious,Conscious Token,0.309535,144873123,1442515.0
+snek,snek,Snek,0.00193694,144868487,3563274.0
+river,river,River,7.39,144654751,3229869.0
+zilliqa,zil,Zilliqa,0.00726943,142698835,17299560.0
+stasis-eurs,eurs,STASIS EURO,1.15,142642024,19319.09
+spiko-us-t-bills-money-market-fund,ustbl,Spiko US T-Bills Money Market Fund,1.065,142536547,0.0
+super-oeth,superoeth,Super OETH,3400.86,142449991,330476.0
+wrapped-aave-ethereum-usdc,waethusdc,Wrapped Aave Ethereum USDC,1.15,142190763,3771700.0
+flare-bridged-xrp-flare,fxrp,Flare Bridged XRP (Flare),2.33,141610325,2797923.0
+baby-doge-coin,babydoge,Baby Doge Coin,8.12729e-10,140100671,7539059.0
+melania-meme,melania,Melania Meme,0.168755,139732474,33280225.0
+theo-short-duration-us-treasury-fund,thbill,Theo Short Duration US Treasury Fund,1.012,139091169,5345308.0
+ultima,ultima,Ultima,3530.86,138995160,12674210.0
+mag7-ssi,mag7.ssi,MAG7.ssi,0.820604,138440806,1559565.0
+agora-dollar,ausd,AUSD,0.999484,137325014,24719145.0
+stargate-finance,stg,Stargate Finance,0.140869,136718999,7080542.0
+yieldfi-ytoken,yusd,YieldFi yToken,1.13,136221079,3505.34
+cat-in-a-dogs-world,mew,cat in a dogs world,0.00152762,135927112,18184747.0
+mog-coin,mog,Mog Coin,3.47221e-07,135587226,13334791.0
+turbo,turbo,Turbo,0.0019572,135484442,19703730.0
+grass,grass,Grass,0.304238,135466812,18674298.0
+minidoge-5,minidoge,Minidoge,1.91554e-07,135396351,3810073.0
+venom,venom,Venom,0.063698,134722117,157422.0
+popcat,popcat,Popcat,0.136817,133454305,213266366.0
+celo,celo,Celo,0.22659,132875172,19246307.0
+pirate-chain,arrr,Pirate Chain,0.674876,132435376,650530.0
+bedrock-btc,brbtc,Bedrock BTC,116166.0,132265251,0.0
+threshold-network-token,t,Threshold Network,0.01224771,132101553,6549633.0
+safe,safe,Safe,0.199194,131929018,5863076.0
+crypto-com-staked-eth,cdceth,Crypto.com Staked ETH,3622.71,131908421,129577.0
+agentfun-ai,agentfun,AgentFun.AI,1.32,131843511,799.78
+apollo-diversified-credit-securitize-fund,acred,Apollo Diversified Credit Securitize Fund,1066.73,131657900,0.0
+unit-pump,upump,Unit Pump,0.00412148,130776936,9436106.0
+wefi,wfi,WeFi,1.74,127875365,2471774.0
+drift-protocol,drift,Drift Protocol,0.32913,127703250,16828399.0
+saros-finance,saros,Saros,0.04861348,127586075,4561325.0
+avantis,avnt,Avantis,0.491749,126892130,38847939.0
+coinex-token,cet,CoinEx,0.04863599,126127388,117999.0
+bio-protocol,bio,Bio Protocol,0.070808,125601650,33519571.0
+dola-usd,dola,DOLA,0.995651,125124902,637315.0
+infrared-bera,ibera,Infrared Bera,1.59,124673451,210649.0
+bitkub-coin,kub,KUB Coin,1.42,123785555,1671453.0
+proton,xpr,XPR Network,0.00436954,123720310,2958761.0
+astar,astr,Astar,0.01484515,122370694,6553894.0
+velo,velo,Velo,0.00693779,122250802,17202033.0
+sui-bridged-wbtc-sui,wbtc,Sui Bridged WBTC (Sui),101424.0,120857999,5770849.0
+stp-network,awe,AWE Network,0.062157,120814105,6288184.0
+wrapped-aave-ethereum-usdt,waethusdt,Wrapped Aave Ethereum USDT,1.15,120767284,4766393.0
+metal-blockchain,metal,Metal Blockchain,0.235485,119837729,926190.0
+wrapped-aave-ethereum-weth,waethweth,Wrapped Aave Ethereum WETH,3593.08,119303078,289481.0
+qubic-network,qubic,Qubic,9.41901e-07,118628063,3276789.0
+rollbit-coin,rlb,Rollbit Coin,0.063453,117525846,266059.0
+zetachain,zeta,ZetaChain,0.103792,116502263,10197070.0
+ozone-chain,ozo,Ozone Chain,0.129911,116353033,213390.0
+recall,recall,Recall,0.176337,116288789,170484972.0
+blur,blur,Blur,0.04430306,115243996,10010261.0
+gaib-ai-dollar-alpha-usdc,aidausdc,Gaib AI Dollar Alpha USDC,0.999144,114937993,187045.0
+chia,xch,Chia,7.82,114321386,6318081.0
+anzen-usdz,usdz,Anzen USDz,0.990799,113869107,62708.0
+restaking-vault-eth,rsteth,Restaking Vault ETH,4195.5,113721797,211.67
+tdccp,tdccp,TDCCP,0.1764,113184885,127108.0
+compound-ether,ceth,cETH,68.52,112666907,88.22
+peanut-the-squirrel,pnut,Peanut the Squirrel,0.110963,111333457,33481192.0
+vethor-token,vtho,VeThor,0.00115589,111310346,4311642.0
+frax-usd,frxusd,Frax USD,0.998939,111110992,3116232.0
+alchemist-ai,alch,Alchemist AI,0.130542,110884876,32547909.0
+usda-3,usda,USDA,0.997502,110724509,29977321.0
+moonwell-flagship-eth-morpho-vault,mweth,Moonwell Flagship ETH (Morpho Vault),3667.24,110163805,125.17
+avalanche-bridged-weth-avalanche,weth,Avalanche Bridged WETH (Avalanche),3407.23,110104838,25152747.0
+quantum-resistant-ledger,qrl,Quantum Resistant Ledger,1.4,109566422,55827.0
+unibase,ub,Unibase,0.04390075,109030112,24415557.0
+siacoin,sc,Siacoin,0.00194213,108917155,5005165.0
+zignaly,zig,ZIGChain,0.077135,108808677,4004605.0
+cow-protocol,cow,CoW Protocol,0.206152,108616264,9940633.0
+holotoken,hot,Holo,0.00060951,108280311,6519633.0
+vvs-finance,vvs,VVS Finance,2.52e-06,108026300,601781.0
+verge,xvg,Verge,0.00651626,107542806,9484514.0
+midas-mhyper,mhyper,Midas mHYPER,1.053,107490403,125705.0
+succinct,prove,Succinct,0.542965,106152533,19540898.0
+euler,eul,Euler,5.66,106044593,5964299.0
+ostrich,rich,Ostrich,3.01,105950020,12291.09
+aelf,elf,aelf,0.131571,105743645,4732385.0
+verus-coin,vrsc,Verus,1.33,105409936,6898.03
+omni-network,omni,Omni Network [Old],2.31,105390098,236840.0
+onyc,onyc,Onchain Yield Coin,1.045,104626035,607275.0
+renzo-restaked-lst,pzeth,Renzo Restaked LST,4135.76,104030476,2146.08
+polymesh,polyx,Polymesh,0.08483,103417974,18482992.0
+apex-token-2,apex,APEX,0.797558,103100201,6482999.0
+gems-vip,gems,Gems VIP,0.158581,102119078,1028749.0
+mantra-dao,om,MANTRA,0.090401,101267982,40511073.0
+tradable-singapore-fintech-ssl-2,pc0000023,Tradable Singapore Fintech SSL,1.0,100846154,0.0
+ring-usd,usdr,Ring USD,0.999233,100492508,12636.62
+qusdt,qusdt,QL1 Bridged USDT (QL1),0.999825,99982494,413.45
+ordinals,ordi,ORDI,4.71,99286708,35552106.0
+skale,skl,SKALE,0.01637742,99122625,7228280.0
+savings-xdai,sdai,Savings xDAI,1.21,98849852,10077855.0
+centrifuge-2,cfg,Centrifuge,0.174742,98736909,2773129.0
+gmx,gmx,GMX,9.53,98624813,6919082.0
+iotex,iotx,IoTeX,0.01039932,98323334,10983421.0
+casper-network,cspr,Casper Network,0.00723236,98129833,1905930.0
+vicicoin,vcnt,ViciCoin,17.19,97981084,229326.0
+dfdv-staked-sol,dfdvsol,DFDV Staked SOL,175.1,97666651,722.87
+anoma,xan,Anoma,0.03884911,97324513,23111746.0
+vaneck-treasury-fund,vbill,VanEck Treasury Fund,1.0,97179957,0.0
+lcx,lcx,LCX,0.102595,96731457,492901.0
+ankr,ankr,Ankr Network,0.0096673,96660294,42055515.0
+chutes,sn64,Chutes,27.99,96618830,1707386.0
+coti,coti,COTI,0.03896552,96310214,27074179.0
+debridge,dbr,deBridge,0.02335534,96265191,7419521.0
+peaq-2,peaq,peaq,0.066282,95588489,5116444.0
+resolv-rlp,rlp,Resolv Liquidity Provider Token,1.26,95520450,464981.0
+frax-share,frax,Frax (prev. FXS),1.062,95461995,10808399.0
+hashkey-ecopoints,hsk,HashKey Platform Token,0.307601,94960146,1936199.0
+edu-coin,edu,Open Campus,0.156709,94153574,12960211.0
+cash-4,cash,CASH,1.0,94088307,4534338.0
+request-network,req,Request,0.125719,93862567,2208800.0
+sushi,sushi,Sushi,0.483842,93402671,44366221.0
+nexpace,nxpc,Nexpace,0.422582,93384741,56343783.0
+mashida,mshd,Mashida,0.00934292,93315992,25669.0
+helder,hldr,Helder,0.265296,92918096,11157.87
+vaultbridge-bridged-wbtc-katana,vbwbtc,VaultBridge Bridged WBTC (Katana),101549.0,92664221,3275674.0
+vana,vana,Vana,3.01,92558578,20648351.0
+swop-2,swop,Swop,0.00924711,92480154,48.0
+unit-plasma,uxpl,Unit Plasma,0.254759,91701539,5364267.0
+mnee-usd-stablecoin,mnee,MNEE USD Stablecoin,0.998721,91429121,107408.0
+yu,yu,Yala Stablecoin,0.999209,91235100,142626.0
+world-mobile-token,wmtx,World Mobile Token,0.113933,89814959,10683630.0
+novem-pro,nvm,Novem Pro,0.410747,89768336,312261.0
+moo-deng,moodeng,Moo Deng,0.090462,89753152,27645342.0
+wrapped-centrifuge,wcfg,Wrapped Centrifuge,0.171909,89474097,309414.0
+bridged-usd-coin-linea,usdc,Linea Bridged USDC (Linea),0.998191,89045295,17381707.0
+momentum-3,mmt,Momentum,0.435303,88985776,188275443.0
+redstone-oracles,red,RedStone,0.303403,88833447,12561988.0
+cronos-bridged-usdt-cronos,usdt,Cronos Bridged USDT (Cronos),1.008,88317745,206064.0
+ethereum-pow-iou,ethw,EthereumPoW,0.815886,88061003,7559930.0
+syndicate-3,synd,Syndicate,0.183999,88058768,10706344.0
+stargate-bridged-usdc,usdc.e,Stargate Bridged USDC,0.999111,87750785,17742008.0
+memecoin-2,meme,Memecoin,0.0014848,87661414,19152365.0
+illuvium,ilv,Illuvium,9.21,87449249,10964546.0
+xyo-network,xyo,XYO Network,0.00622542,86717482,9514619.0
+babylon,baby,Babylon,0.02997343,86335997,46388497.0
+numeraire,nmr,Numeraire,10.71,85786192,8946643.0
+icon,icx,ICON,0.078944,85478662,5954760.0
+api3,api3,Api3,0.620351,85153922,11148198.0
+uma,uma,UMA,0.959303,84746046,8995378.0
+temple,temple,TempleDAO,3.55,84198628,13359.37
+lagrange,la,Lagrange,0.436405,84155650,14881383.0
+bc-token,bc,BCGame Coin,0.0083216,83380452,25195.0
+ore,ore,Ore,202.57,82973143,47741751.0
+stargate-bridged-weth,weth,Stargate Bridged WETH,3386.79,82812285,12086881.0
+orca,orca,Orca,1.37,82502862,9910501.0
+solo-coin,solo,Sologenic,0.206571,82427792,2716052.0
+bitdca,bdca,BitDCA,1.091,82340440,704603.0
+loopring,lrc,Loopring,0.065358,81767334,19526747.0
+pleasing-gold,pgold,Pleasing Gold,4162.74,81289519,94.93
+staked-usd1,susd1+,staked USD1+,1.012,80528572,5.8
+harmony,one,Harmony,0.00538701,79794109,4940903.0
+payfi-strategy-token-usdc,pstusdc,PayFi Strategy Token USDC,1.06,79004153,993817.0
+mask-network,mask,Mask Network,0.786784,78756286,22556244.0
+enjincoin,enj,Enjin Coin,0.04098947,78172697,6267181.0
+bridged-wrapped-ether-starkgate,eth,Bridged Ether (StarkGate),3405.75,77716358,11488628.0
+apro,at,Apro,0.335652,77684416,9577504.0
+susda,susda,sUSDa,1.009,77425430,0.0
+niza-global-2,niza,Niza Global,0.067489,77387807,1454036.0
+l2-standard-bridged-weth-optimism,weth,L2 Standard Bridged WETH (Optimism),3405.52,77371632,8438608.0
+f-x-protocol-fxusd,fxusd,f(x) Protocol fxUSD,0.999573,76886609,4556373.0
+avant-usd,avusd,Avant USD,0.998759,76857449,187897.0
+gohome,gohome,GOHOME,146.47,76791854,3606460.0
+osmosis,osmo,Osmosis,0.101835,76755619,3861335.0
+ontology,ont,Ontology,0.083298,76678821,15325389.0
+pundi-x-2,pundix,Pundi X,0.29634,76652993,4393007.0
+bridged-wrapped-steth-gnosis,wsteth,Bridged Wrapped stETH (Gnosis),4138.72,76634868,9824292.0
+gama-token,gama,Gama Token,0.764393,76460695,322704.0
+pay-coin,pci,Paycoin,0.074735,76415718,336056.0
+altlayer,alt,AltLayer,0.01616426,76340957,25669344.0
+societe-generale-forge-eurcv,eurcv,EUR CoinVertible,1.16,76190428,35268466.0
+tokenbot-2,clanker,tokenbot,76.24,75631271,57716681.0
+felix-feusd,feusd,Felix feUSD,1.001,75531560,3737316.0
+lucidum,lucic,Lucidum,0.459852,75367837,730232.0
+band-protocol,band,Band,0.449813,75165699,8634684.0
+amnis-aptos,amapt,Amnis Aptos,2.97,75014297,468250.0
+spark-2,spk,Spark,0.03831163,75008523,31837410.0
+puff-the-dragon,puff,Puff The Dragon,0.08398,74617902,27954.0
+allora,allo,Allora,0.371064,74521566,396675389.0
+yield-guild-games,ygg,Yield Guild Games,0.109345,74392345,24635674.0
+vaultbridge-bridged-eth-katana,vbeth,VaultBridge Bridged ETH (Katana),3393.68,74286203,15521684.0
+deso,deso,Decentralized Social,7.0,73770344,30864.0
+status,snt,Status,0.01855044,73670220,6009494.0
+constellation-labs,dag,Constellation,0.01955957,73566941,2216202.0
+coca,coca,COCA,0.647782,73564659,367995.0
+venus,xvs,Venus,4.38,73325896,5382393.0
+swipe,sxp,Solar,0.111041,73299049,4371289.0
+waves,waves,Waves,0.728196,72949462,9902431.0
+elizaos,elizaos,ElizaOS,0.00967387,72855208,18262859.0
+onfa,oft,ONFA,0.658042,72647991,2534241.0
+fulcrom,ful,Fulcrom,0.00438832,72485400,86718.0
+fx-usd-saving,fxsave,f(x) USD Saving,1.066,72033584,23087.0
+metaplex,mplx,Metaplex,0.127319,71971930,6860258.0
+pumpbtc,pumpbtc,pumpBTC,89085.0,71637473,63.25
+folks,folks,FOLKS,5.78,71633074,13532044.0
+sudeng,hippo,sudeng,0.00716256,71583244,12651465.0
+jelly-my-jelly,jellyjelly,Jelly-My-Jelly,0.071041,70961312,18675228.0
+ridges-ai,sn62,Ridges AI,21.0,70795932,4368745.0
+stepn,gmt,GMT,0.02270469,70615031,18985379.0
+portal-to-bitcoin,ptb,Portal to Bitcoin,0.03359501,70326583,10419951.0
+pleasing-usd,pusd,Pleasing USD,1.002,70161482,0.0
+daku-v2,daku,Daku V2,0.115875,69895309,46640.0
+og-fan-token,og,OG Fan Token,15.76,69760422,18477486.0
+tellor,trb,Tellor Tributes,25.31,69410509,23748217.0
+zelcash,flux,Flux,0.174103,69281011,19646534.0
+rocket-pool,rpl,Rocket Pool,3.16,69199463,5600154.0
+notcoin,not,Notcoin,0.00069233,69124838,12633433.0
+avant-staked-usd,savusd,Avant Staked USD,1.11,68699759,31088.0
+io,io,io.net,0.289124,68586284,20017700.0
+magic-eden,me,Magic Eden,0.403191,67746244,9242907.0
+usd-coin-ethereum-bridged,usdc.e,Arbitrum Bridged USDC (Arbitrum),0.999661,67581559,18888220.0
+usdx,usdx,USDX,0.606951,67540836,8073.74
+bora,bora,BORA,0.0588,67378620,10154175.0
+restaked-swell-eth,rsweth,Restaked Swell ETH,3490.01,67020282,35543.0
+neiro-3,neiro,Neiro,0.00015817,66870777,31251907.0
+geodnet,geod,Geodnet,0.151658,66546372,958775.0
+seda-2,seda,SEDA,0.105942,65854963,1208194.0
+hyperbeat-usdt,hbusdt,Hyperbeat USDT,1.083,65718532,626102.0
+matrixdock-gold,xaum,Matrixdock Gold,4202.38,64841644,351269.0
+burnedfi,burn,BurnedFi,5.2,64654083,546158.0
+lisk,lsk,Lisk,0.306463,64627522,288767779.0
+ventuals-vhype,vhype,Ventuals vHYPE,38.47,64579050,52693.0
+bitlight,light,Bitlight,1.49,64193675,5947978.0
+bim-2,bim,BIM,2.12,63559910,216969.0
+marsmi,marsmi,MarsMi,0.063531,63539674,157996.0
+ardor,ardr,Ardor,0.063418,62899660,6639268.0
+metis-token,metis,Metis,9.37,62823750,9347904.0
+lista,lista,Lista DAO,0.245245,62732317,6868553.0
+woo-network,woo,WOO,0.03255632,62158498,6910620.0
+home,home,HOME,0.02238417,62026197,9748730.0
+mbg-by-multibank-group,mbg,MBG By Multibank Group,0.477002,61642139,5223746.0
+iostoken,iost,IOST,0.00208188,61435243,6993954.0
+purr-2,purr,Purr,0.102826,61263369,1504308.0
+sui-bridged-ether-sui,sbeth,Sui Bridged Ether (Sui),3410.93,61208202,1922236.0
+siren-2,siren,Siren,0.083471,61041014,7224157.0
+stratis,strax,Xertra,0.03009836,60973896,19433361.0
+straitsx-xusd,xusd,StraitsX XUSD,0.999931,60891277,112583278.0
+tokenlon,lon,Tokenlon,0.489398,60696289,30608.0
+ark,ark,ARK,0.313887,60333230,5162770.0
+book-of-meme,bome,BOOK OF MEME,0.00086843,60125757,37431821.0
+staked-hype,sthype,Staked HYPE,38.55,60078039,17295.18
+subsquid,sqd,SQD,0.067868,60044065,13055250.0
+blast,blast,Blast,0.00120518,59750240,4852577.0
+degen-base,degen,Degen,0.00161491,59695179,10476637.0
+chromaway,chr,Chromia,0.070269,59684293,7400798.0
+celium,sn51,Celium,19.9,59674696,758070.0
+entangle,ntgl,Entangle,9.664e-05,59579408,1.46
+hive,hive,Hive,0.11864,59101604,9036770.0
+quantixai,qai,QuantixAI,73.33,58951070,8164145.0
+solv-protocol-solvbtc-jupiter,solvbtc.jup,Solv Protocol SolvBTC Jupiter,108997.0,58943779,491.87
+okzoo,aiot,OKZOO,0.524187,58876507,3239696.0
+aixbt,aixbt,aixbt,0.058983,58832029,20205138.0
+iexec-rlc,rlc,iExec RLC,0.812132,58829246,6839807.0
+comedian,ban,Comedian,0.058799,58636504,8759153.0
+somnia,somi,Somnia,0.363219,58473404,17298183.0
+coreum,coreum,Coreum,0.089799,58358004,201651.0
+terra-luna-2,luna,Terra,0.084483,58182667,17258192.0
+biconomy,bico,Biconomy,0.058125,57950829,7551452.0
+openledger-2,open,OpenLedger,0.268565,57748694,16019687.0
+orbs,orbs,Orbs,0.01220185,57711701,5257784.0
+paxos-standard,usdp,Pax Dollar,0.999778,57699645,1391571.0
+tornado-cash,torn,Tornado Cash,15.25,57653896,1758514.0
+secret,scrt,Secret,0.177794,57586202,6802017.0
+b3,b3,B3 (Base),0.00186618,57554376,2691975.0
+stronghold-token,shx,Stronghold,0.01069331,57546003,626781.0
+anyspend,any,Anyspend,0.261127,57448006,1736467.0
+bancor,bnt,Bancor Network,0.518509,57419532,737596.0
+energy-web-token,ewt,Energy Web,0.94571,57263614,446024.0
+vndc,vndc,VNDC,3.992e-05,56805320,15.02
+constitutiondao,people,ConstitutionDAO,0.01114166,56602664,17915507.0
+power-ledger,powr,Powerledger,0.106194,56416921,13942524.0
+yooldo-games,esports,Yooldo Games,0.374841,56410974,13154880.0
+swarm-network,truth,Swarm Network,0.02706509,56392018,6937508.0
+alchemy-pay,ach,Alchemy Pay,0.01137716,56309193,16256984.0
+audiera,beat,Audiera,0.394799,56083059,95059963.0
+ronin-bridged-weth-ronin,weth,Ronin Bridged WETH (Ronin),3405.23,56032442,1135059.0
+zedxion,zedxion,Zedxion,0.457527,55902728,287213.0
+big-time,bigtime,Big Time,0.0291951,55794212,11342156.0
+dialectic-usd-vault,dusd,Dialectic USD Vault,1.005,55589697,74210.0
+avici,avici,Avici,4.34,55528447,15338968.0
+dia-data,dia,DIA,0.462663,55444551,7014898.0
+magic-internet-money,mim,Magic Internet Money (Ethereum),0.976702,55417808,1703.11
+bridged-tether-opbnb,usdt,Bridged Tether (opBNB),0.99719,55409823,13417.47
+aura-on-sol,aura,aura,0.057568,55282061,2168597.0
+ocean-protocol,ocean,Ocean Protocol,0.275729,55201205,516539.0
+tagger,tag,TAGGER,0.0005106,55147499,4767948.0
+binance-usd,busd,BUSD,0.997221,54873348,53995.0
+definitive,edge,Definitive,0.268112,54442700,2077385.0
+binance-peg-zcash-token,zec,Binance-Peg ZEC,453.12,54383274,26847696.0
+swftcoin,swftc,SWFTCOIN,0.0054113,54177637,2058912.0
+4-2,4,4,0.05356,53922793,9397010.0
+mass-vehicle-ledger,mvl,MVL,0.00196974,53814626,997602.0
+anvil,anvl,Anvil,0.00065438,53733573,29609.0
+delysium,agi,Delysium,0.0249548,53438399,2405863.0
+ai16z,ai16z,ai16z,0.04858812,53305610,4893452.0
+world-assets,inc,WorldAssets,0.589616,53022283,525491.0
+ecomi,omi,ECOMI,0.00019505,52858133,8070332.0
+impossible-cloud-network-token,icnt,Impossible Cloud Network Token,0.315497,52756092,15020862.0
+everipedia,iq,IQ,0.00221575,52732471,1988196.0
+songbird,sgb,Songbird,0.00328887,52721772,155537.0
+xpin-network,xpin,XPIN Network,0.00339275,52678353,10310123.0
+nkyc-token,nkyc,NKYC Token,13.22,52626226,206357.0
+spell-token,spell,Spell,0.00030834,52623321,53512774.0
+bonfida,fida,Bonfida,0.05292,52619056,4800441.0
+optio,opt,Optio,0.00499566,52610119,12531.99
+escoin-token,elg,Escoin,0.285519,52587479,365585.0
+apriori,apr,aPriori,0.284222,52570126,13396540.0
+orderly-network,order,Orderly,0.156287,52462519,8738687.0
+overtake,take,OVERTAKE,0.325096,52431323,11031675.0
+kelp-gain,ageth,Kelp Gain,3553.84,52099901,7574.14
+carv,carv,CARV,0.171351,52072509,13589246.0
+aevo-exchange,aevo,Aevo,0.056725,52055476,21473063.0
+sapien-2,sapien,Sapien,0.206127,51994078,37072722.0
+balancer,bal,Balancer,0.803842,51978261,2828080.0
+mezo-wrapped-btc,btc,Mezo Wrapped BTC,100743.0,51778520,15564.88
+cronos-bridged-wbtc-cronos,wbtc,Cronos Bridged WBTC (Cronos),102686.0,51711592,195963.0
+whiteheart,white,Whiteheart,5802.3,51570842,9.55
+zcoin,firo,Firo,2.91,51499101,1156724.0
+resupply-usd,reusd,Resupply USD,0.990206,51155367,1745927.0
+hivemapper,honey,Hivemapper,0.0098972,51117906,10082763.0
+audius,audio,Audius,0.03714412,50948505,4757354.0
+sign-global,sign,Sign,0.03750088,50657646,5593823.0
+unifai-network,uai,UnifAI Network,0.212997,50540162,55906680.0
+marinade,mnde,Marinade,0.090742,50366331,2345117.0
+ergo,erg,Ergo,0.609711,50258129,193395.0
+osaka-protocol,osak,Osaka Protocol,6.5781e-08,50087428,21565.0
+kyber-network-crystal,knc,Kyber Network Crystal,0.293998,49987051,8691884.0
+mine-blue,mb,Mine Blue,0.03467993,49867645,81768.0
+targon,sn4,Targon,15.38,49812731,568902.0
+yzy,yzy,YZY,0.384153,49765929,11701821.0
+tokamak-network,ton,Tokamak Network,0.915504,49726164,1374010.0
+kgen,kgen,KGeN,0.250659,49587073,4521860.0
+auki-labs,auki,Auki,0.01585308,49487477,105670.0
+velodrome-finance,velo,Velodrome Finance,0.04644493,49430216,28496613.0
+btu-protocol,btu,BTU Protocol,0.615381,49230493,61.54
+milk-alliance,mlk,MiL.k,0.096333,49195992,4348807.0
+liquity,lqty,Liquity,0.499346,49065388,11452659.0
+bless-2,bless,Bless,0.02664027,49051591,15813270.0
+honey-3,honey,Honey,0.997716,48946152,4285926.0
+venice-token,vvv,Venice Token,1.21,48926729,3069160.0
+clearpool,cpool,Clearpool,0.058129,48835445,3222194.0
+gigachad-2,giga,Gigachad,0.00504693,48602067,2439312.0
+veraone,vro,VeraOne,132.19,48247532,42055.0
+mythos,myth,Mythos,0.060603,48163959,1025315.0
+token-pocket,tpt,TokenPocket Token,0.01399617,48104073,135398.0
+usd,usd+,Overnight.fi USD+,0.999844,48078126,1383876.0
+sanctum-2,cloud,Cloud,0.095288,48004788,923128.0
+zentry,zent,Zentry,0.00614119,47853005,7865820.0
+echelon-prime,prime,Echelon Prime,0.867353,47852914,1366226.0
+cjournal-2,cjl,CJournal,0.081297,47838353,50555.0
+harrypotterobamasonic10in,bitcoin,HarryPotterObamaSonic10Inu (ETH),0.04765912,47779636,6750743.0
+janction,jct,Janction,0.0041336,47662140,38823008.0
+pythia,pythia,PYTHIA,0.04944287,47650276,1214009.0
+sai,sai,Sai,17.86,47625941,1198.62
+solayer,layer,Solayer,0.226241,47583671,7572657.0
+gemini-dollar,gusd,Gemini Dollar,0.999348,47572569,267395.0
+manta-network,manta,Manta Network,0.105352,47526470,11562575.0
+hex-trust-usdx,usdx,Hex Trust USD,0.997005,47522749,9711.18
+moonwell-artemis,well,Moonwell,0.01057853,47461229,924658.0
+mountain-protocol-usdm,usdm,Mountain Protocol USD,0.986443,47349744,99.86
+nillion,nil,Nillion,0.174051,47233119,8672746.0
+atoshi,atos,Atoshi,0.052246,47211194,60732.0
+civic,cvc,Civic,0.059019,46957825,45071747.0
+ong,ong,Ontology Gas,0.109331,46933971,5897338.0
+liquity-bold-2,bold,BOLD,1.001,46810862,442002.0
+mindwavedao,nila,MindWaveDAO,0.055291,46597143,152879.0
+sygnum-fiusd-liquidity-fund,fiusd,Sygnum FIUSD Liquidity Fund,11655.9,46596325,0.0
+across-protocol,acx,Across Protocol,0.072476,46563010,4345715.0
+hyperbeat-lst-vault,lsthype,Hyperbeat LST Vault,39.55,46530066,1672.05
+cyberconnect,cyber,CYBER,0.92471,45953171,11890644.0
+changenow,now,ChangeNOW,0.547757,45930866,8816.56
+socean-staked-sol,inf,Sanctum Infinity,210.18,45899705,4300547.0
+iagon,iag,Iagon,0.121405,45851769,4213096.0
+noble-dollar-usdn,usdn,Noble Dollar (USDN),0.999901,45703937,47033.0
+troll-2,troll,TROLL,0.04545622,45624090,6707684.0
+goatseus-maximus,goat,Goatseus Maximus,0.04545634,45586322,9024114.0
+chain-key-bitcoin,ckbtc,Chain-key Bitcoin,100521.0,45386904,154075.0
+verasity,vra,Verasity,0.00053225,45360464,16557865.0
+freysa-ai,fai,Freysa AI,0.00554206,45336708,686766.0
+cookie,cookie,Cookie DAO,0.071969,45245737,10885447.0
+flock-2,flock,FLOCK,0.18592,45214045,6736122.0
+acet-token,act,Acet,0.02627903,45157652,46424.0
+auction,auction,Bounce,6.36,45157040,8251971.0
+pha,pha,PHALA,0.055141,45121531,9498740.0
+avalon-2,avl,Avalon,0.177239,45038402,133081232.0
+storx,srx,StorX,0.07435,45010851,2825350.0
+stbl,stbl,STBL,0.090445,44980465,29473995.0
+tominet,tomi,TOMI,2.72e-06,44878579,313900.0
+sats-ordinals,sats,SATS (Ordinals),2.1263e-08,44810630,6052564.0
+aurora-near,aurora,Aurora,0.068395,44758102,859388.0
+steem,steem,Steem,0.084073,44734004,27355853.0
+dovu-2,dovu,DOVU,0.0044801,44671074,78250.0
+marlin,pond,Marlin,0.00543569,44637537,2418771.0
+sui-bridged-usdt-sui,sbusdt,Sui Bridged USDT (Sui),0.999942,44451650,31007476.0
+bridged-wrapped-bitcoin-starkgate,wbtc,Bridged Wrapped Bitcoin (StarkGate),101855.0,44343016,7643272.0
+dora-2,dora,DORA,0.04432461,44322514,374875.0
+lava-network,lava,Lava Network,0.138305,44295896,1244064.0
+idia,idia,Impossible Finance Launchpad,0.059144,44182385,73896.0
+arcblock,abt,Arcblock,0.442667,44172305,253247.0
+dkargo,dka,dKargo,0.00879142,43960986,2411562.0
+usdx-money-usdx,usdx,Stables Labs USDX,0.064049,43846773,3289.29
+huma-finance,huma,Huma Finance,0.02522501,43730201,89519412.0
+g-token,g,Gravity (by Galxe),0.00604377,43724859,8467418.0
+project-galaxy,gal,GAL (migrated to Gravity - G),0.341495,43624788,168.04
+solayer-staked-sol,ssol,Solayer Staked SOL,170.59,43510067,197183.0
+doodles,dood,Doodles,0.00556012,43402632,8225744.0
+taiko,taiko,Taiko,0.229956,43180760,7718196.0
+yield-basis,yb,Yield Basis,0.488165,43069239,50185960.0
+qanplatform,qanx,QANplatform,0.02525494,42842156,166338.0
+wazirx,wrx,WazirX,0.093775,42810186,111161.0
+sophon,soph,Sophon,0.02125179,42537023,7628634.0
+rif-token,rif,Rootstock Infrastructure Framework,0.04246453,42491529,1947937.0
+nusd,susd,Synthetix sUSD,0.972874,42449246,627450.0
+anime,anime,Animecoin,0.00762684,42293056,36628633.0
+coinbase-wrapped-xrp,cbxrp,Coinbase Wrapped XRP,2.35,42167957,1153021.0
+wrapped-xrp,wxrp,Wrapped XRP,2.35,42156158,29340.0
+bridged-tether-linea,usdt,Bridged Tether (Linea),0.999127,42155959,9135952.0
+law-blocks,lbt,Law Blocks,0.171678,42087281,476294.0
+11-11,11.11,11.11,0.04045409,42010822,22681786.0
+certik,ctk,Shentu,0.281231,41981476,2563498.0
+reservoir-srusd,srusd,Reservoir srUSD,1.11,41859745,10.19
+vine,vine,Vine,0.04173025,41790351,11316191.0
+sonic-svm,sonic,Sonic SVM,0.115834,41771327,13726346.0
+moonwell-flagship-usdc-morpho-vault,mwusdc,Moonwell Flagship USDC (Morpho Vault),0.957768,41724989,1.17
+bsquared-network,b2,BSquared Network,0.999896,41598141,27023172.0
+austin-capitals,aux,Austin Capitals,4.25,41592744,78468.0
+orcib,palmo,ORCIB,0.01631299,41383747,43852.0
+wax,waxp,WAX,0.01180013,41142154,5989758.0
+gamebuild,game,GameBuild,0.00224068,41133804,1773550.0
+vaultbridge-bridged-usdc-katana,vbusdc,VaultBridge Bridged USDC (Katana),0.998031,41088381,27236045.0
+cobak-token,cbk,Cobak,0.417215,41053514,4166867.0
+binance-peg-dai,dai,Binance-Peg DAI,0.999621,40996002,705250.0
+space-id,id,SPACE ID,0.094887,40919907,9837141.0
+steakhouse-eth-morpho-vault,steaketh,Steakhouse ETH Morpho Vault,3527.14,40839744,0.0
+ekubo-protocol,ekubo,Ekubo Protocol,4.09,40838041,201036.0
+mira-3,mira,Mira,0.19952,40819800,12082347.0
+destra-network,dsync,Destra Network,0.04075361,40765369,2034583.0
+the-grays-currency,ptgc,The Grays Currency,0.00013984,40720651,297544.0
+magic,magic,Treasure,0.128495,40701741,41387289.0
+caldera,era,Caldera,0.232489,40635695,16318154.0
+metal,mtl,Metal DAO,0.465121,40478598,11802090.0
+bit2me,b2m,Bit2Me,0.01359693,40412852,39889.0
+chaingpt,cgpt,ChainGPT,0.04640881,40273347,6158561.0
+nomina,nom,Nomina,0.01385433,40267168,6956032.0
+gains-network,gns,Gains Network,1.47,40245592,1759971.0
+wiki-cat,wkc,Wiki Cat,7.4313e-08,40194961,530627.0
+joe,joe,JOE,0.100113,40039290,4865700.0
+stakestone,sto,StakeStone,0.177669,40020516,13029963.0
+cartesi,ctsi,Cartesi,0.04498109,39980892,5506088.0
+aegis-yusd,yusd,Aegis YUSD,0.999265,39978546,386607.0
+wrapped-nxm,wnxm,Wrapped NXM,80.58,39824698,834322.0
+usd-coin-avalanche-bridged-usdc-e,usdc.e,Avalanche Bridged USDC (Avalanche),0.999737,39719276,1437160.0
+reactive-network,react,Reactive Network,0.093967,39712667,539417.0
+smooth-love-potion,slp,Smooth Love Potion,0.00109404,39547483,3624909.0
+xai-blockchain,xai,Xai,0.02119725,39089294,10191413.0
+singularitynet,agix,SingularityNET,0.144475,39049248,25877.0
+resolv,resolv,Resolv,0.118929,38870613,53276273.0
+terrausd,ustc,TerraClassicUSD,0.00694171,38805292,3602645.0
+hippo-protocol,hp,Hippo Protocol,0.03144752,38668060,1901361.0
+hyperbeat-ultra-hype,hbhype,Hyperbeat Ultra HYPE,39.56,38652280,29899.0
+hylo-usd,hyusd,Hylo USD,0.998318,38644836,1952053.0
+trevee-plasma-usd,plusd,Trevee Plasma USD,0.972222,38636526,1839.58
+dent,dent,Dent,0.00040257,38608784,2852909.0
+nym,nym,Nym,0.04681913,38530061,1343674.0
+blockv,vee,BLOCKv,0.01053741,38471635,30483.0
+seth,seth,sETH,3320.93,38422340,121.72
+georgeplaysclashroyale,clash,GeorgePlaysClashRoyale,0.03838679,38402357,756779.0
+dogelon-mars,elon,Dogelon Mars,6.9936e-08,38397572,3303086.0
+islamic-coin,islm,Islamic Coin,0.01718949,38365439,126432.0
+wilder-world,wild,Wilder World,0.098526,38328756,5535504.0
+bankercoin-2,bnkr,BankrCoin,0.00038077,38035028,1655299.0
+avalanche-old-bridged-wbtc-avalanche,wbtc.e,Avalanche Bridged WBTC (Avalanche),101881.0,38013361,323644.0
+corn-3,corn,Corn,0.0723,38009911,17731430.0
+baby-shark-universe,bsu,Baby Shark Universe,0.226917,38009633,47935564.0
+pepecoin-network,pep,Pepecoin,0.00037795,37948239,194996.0
+ao-computer,ao,ao Computer,7.48,37839800,435663.0
+universal-eth,unieth,Universal ETH,3761.68,37830015,92044.0
+medibloc,med,Medibloc,0.00353801,37775855,734451.0
+plume-usd,pusd,Plume USD,1.001,37705302,384718.0
+looped-hype,lhype,Looped Hype,38.95,37696680,143721.0
+chex-token,chex,Chintai,0.0377386,37664013,620242.0
+helio-protocol-hay,lisusd,Lista USD,0.998802,37550834,281217.0
+banana-gun,banana,Banana Gun,9.33,37542530,10587844.0
+wmatic,wpol,Wrapped POL,0.168946,37527554,9145355.0
+unity-2,uty,Unity,0.999813,37482400,114622.0
+liquity-usd,lusd,Liquity USD,1.0,37307626,226007.0
+moonriver,movr,Moonriver,3.6,37233571,13520078.0
+safecoin,safe,SAFEbit,0.194334,37190701,869996.0
+game-by-virtuals,game,GAME by Virtuals,0.03708811,37119430,5784652.0
+a-hunters-dream,caw,A Hunters Dream,5.8134e-08,36979989,567075.0
+glidr,glidr,Glidr,1.16,36898756,107753.0
+researchcoin,rsc,ResearchCoin,0.295318,36878701,596979.0
+hydradx,hdx,Hydration,0.00623122,36784414,44547.0
+botxcoin,botx,BOTXCOIN,0.02085491,36684877,70394.0
+devve,devve,DevvE,0.419105,36585453,371663.0
+unipoly,unp,Unipoly,0.130662,36484689,304164.0
+holoworld,holo,Holoworld,0.104627,36316854,13808072.0
+usdx-money-staked-usdx,susdx,Stables Labs Staked USDX,0.948324,36245839,26954.0
+mantle-bridged-usdc-mantle,usdc,Mantle Bridged USDC (Mantle),0.99461,36225238,1427391.0
+derive,drv,Derive,0.04259808,36220545,191743.0
+paparazzi-token,paparazzi,Paparazzi Token,0.01069005,36142343,770732.0
+hive_dollar,hbd,Hive Dollar,1.036,36012318,13180.37
+boundless,zkc,Boundless,0.179025,35944592,20309409.0
+bifrost,bfc,Bifrost,0.02573246,35800501,1232847.0
+proprietary-trading-network,sn8,Proprietary Trading Network,10.51,35777850,440534.0
+black-phoenix,bpx,Black Phoenix,0.00618295,35672429,866.35
+yield-optimizer-eth,yoeth,Yield Optimizer ETH,3640.21,35602724,99021.0
+celo-dollar,cusd,Celo Dollar,1.0,35550398,3929915.0
+quark-chain,qkc,QuarkChain,0.00494087,35549615,1531368.0
+fractal-bitcoin,fb,Fractal Bitcoin,0.398796,35538280,3322912.0
+dymension,dym,Dymension,0.087856,35491135,6029542.0
+wink,win,WINkLink,3.56e-05,35398024,14321796.0
+airtor-protocol,anyone,ANyONe Protocol,0.438352,35394100,1143021.0
+savings-crvusd,scrvusd,Savings crvUSD,1.077,35226935,2080700.0
+gogopool-ggavax,stavax,Hypha Staked AVAX,19.24,35226915,103752.0
+gigadot,gdot,GIGADOT,2.9,35142758,578614.0
+bucket-protocol-buck-stablecoin,buck,Bucket Protocol BUCK Stablecoin,0.994018,35043952,586382.0
+ix-token,ixt,Planet IX,0.228663,34969029,103302.0
+moonbeam,glmr,Moonbeam,0.03421912,34958716,3631636.0
+electroneum,etn,Electroneum,0.0019437,34921241,1364935.0
+bridged-usd-coin-optimism,usdc.e,Standard Bridged USDC.e (Optimism),1.0,34914905,839885.0
+pinksale,pinksale,PinkSale,348.21,34834027,2.3
+hunt-token,hunt,Hunt,0.174815,34766853,3185742.0
+bitcoin-on-katana,btck,Bitcoin on Katana,101739.0,34723514,186751.0
+bouncebit,bb,BounceBit,0.084389,34612945,13259708.0
+xtcom-token,xt,XT.com,5.72,34559556,24257585.0
+limitless-3,lmts,Limitless,0.262357,34527989,2260829.0
+advertise-coin,adco,Advertise Coin,0.767428,34515358,11616.29
+supra,supra,Supra,0.00173427,34460836,3645133.0
+snowbank,sb,Snowbank,215.69,34432175,196.74
+amiko,amiko,Amiko,0.04464499,34418862,278864.0
+medxt,medxt,MEDXT,0.00165312,34386063,6389.32
+zerobase,zbt,ZEROBASE,0.155833,34229984,21648381.0
+pol-staked-wbera,swbera,POL Staked WBERA,2.21,34186718,108082.0
+darkstar,darkstar,DarkStar,0.116623,34130649,1379132.0
+hosky,hosky,Hosky,3.4116e-08,34124994,139473.0
+deapcoin,dep,DEAPCOIN,0.0012378,34043795,1455991.0
+renzo,rez,Renzo,0.00756902,33972416,8267354.0
+punkstrategy,pnkstr,PunkStrategy,0.03583068,33967826,644743.0
+lorenzo-protocol,bank,Lorenzo Protocol,0.079678,33910649,14414695.0
+rujira,ruji,Rujira,0.455136,33904166,116695.0
+trevee-staked-plasma-usd,splusd,Trevee Staked Plasma USD,0.81009,33902567,504.65
+cetus-protocol,cetus,Cetus Protocol,0.03860835,33789326,9266127.0
+diamond-launch,dlc,Diverge Loop,0.03679788,33784359,36690.0
+global-commercial-business,gcb,Global Commercial Business,0.02806949,33735173,18936.76
+sportstensor,sn41,Sportstensor,10.72,33731884,7440439.0
+aintivirus,ainti,AIntivirus,0.0337323,33726458,0.0
+solidus-aitech,aitech,Solidus Ai Tech,0.01960761,33686041,10162199.0
+pippin,pippin,pippin,0.03353597,33643370,6576926.0
+aergo,aergo,Aergo,0.071171,33636467,11150123.0
+coin98,c98,Coin98,0.03350563,33577899,16100819.0
+binance-peg-avalanche,avax,Binance-Peg Avalanche,16.76,33573980,78486.0
+mango-network,mgo,Mango Network,0.0210024,33373434,4146722.0
+ankreth,ankreth,Ankr Staked ETH,4285.84,33368637,7.09
+apertum,aptm,Apertum,0.524693,33324238,714233.0
+hyperlane,hyper,Hyperlane,0.161529,33260764,9994948.0
+tradoor,tradoor,Tradoor,2.31,33022113,3008009.0
+synfutures,f,SynFutures,0.01132172,32936314,12792697.0
+xtusd,xtusd,XT Stablecoin XTUSD,0.99969,32798453,3759074.0
+autonolas,olas,Autonolas,0.142341,32776234,262817.0
+gods-unchained,gods,Gods Unchained,0.083722,32714373,6925694.0
+dialectic-eth-vault,deth,Dialectic ETH Vault,3415.94,32700308,38849.0
+nirvana-ana-2,ana,Nirvana ANA,4.21,32678566,1799.81
+keep-network,keep,Keep Network,0.059324,32607423,4130.21
+lorenzo-stbtc,stbtc,Lorenzo stBTC,101101.0,32469096,1120.59
+tesla-xstock,tslax,Tesla xStock,429.27,32435820,23723607.0
+pocket-network,pokt,Pocket Network,0.01612466,32320947,1658474.0
+cross-2,cross,Cross,0.097165,32302628,13059151.0
+c8ntinuum,ctm,c8ntinuum,0.03899539,32167396,1293442.0
+adshares,ads,Adshares,0.83089,32157942,1059825.0
+uquid-coin,uqc,Uquid Coin,3.19,31901025,20045.0
+surge-4,surge,Surge,0.064478,31788686,8695118.0
+usual,usual,Usual,0.03026115,31786550,8934906.0
+meet48,idol,MEET48,0.03512635,31686190,14695616.0
+benqi,qi,BENQI,0.00439736,31669771,1310655.0
+victoria-vr,vr,Victoria VR,0.00388314,31623353,1083281.0
+sceptre-staked-flr,sflr,Sceptre Staked FLR,0.0249752,31576732,171497.0
+compound-usd-coin,cusdc,Compound USDC,0.02527848,31537239,2477.06
+defiway,defi,Defiway,0.314633,31463318,6.54
+gradients,sn56,Gradients,9.66,31365801,68198.0
+goldfinch,gfi,Goldfinch,0.335271,31254740,221664.0
+huobi-token,ht,Huobi,0.28654,31244652,15922.44
+radix,xrd,Radix,0.00235049,31233046,73895.0
+zeus-netwok-zbtc,zbtc,Zeus Network zBTC,101598.0,31177185,2492316.0
+zerebro,zerebro,Zerebro,0.0312209,31143740,7270182.0
+dacxi,dxi,Dacxi,0.00077586,31131861,434002.0
+look,look,LOOK,0.03342887,31116002,3130683.0
+intuition,trust,Intuition,0.172725,31114368,217699231.0
+aria-2,ariaip,Aria,0.095007,31085024,3351808.0
+liqwid-finance,lq,Liqwid Finance,1.52,30788337,6404.14
+hemi,hemi,Hemi,0.031479,30702461,10179629.0
+torch-of-liberty,liberty,Torch of Liberty,0.03091714,30684086,560957.0
+celer-network,celr,Celer Network,0.00542009,30635488,2179607.0
+kujira,kuji,Kujira,0.107759,30629900,162.07
+kled-ai,kled,Kled AI,0.03057634,30625256,939951.0
+alchemix,alcx,Alchemix,12.11,30563632,27188344.0
+sx-network-2,sx,SX Network,0.05683,30526409,4133.28
+ssv-network,ssv,SSV Network,4.29,30488954,10815792.0
+adventure-gold,agld,Adventure Gold,0.346859,30314578,16468637.0
+tether-rainbow-bridge,usdt.e,Bridged Tether (Rainbow Bridge),0.999896,30128506,58516.0
+tether-gold-tokens,xaut0,Tether Gold Tokens,4167.06,30085207,6538343.0
+bugscoin,bgsc,BugsCoin,0.00270858,30039654,4919552.0
+gxchain,gxc,GXChain,0.400056,30026093,2262.42
+luck-3,luck,Luckify,0.149573,29915646,111753.0
+carrot-2,crt,Carrot,112.71,29773053,81537.0
+ai-rig-complex,arc,AI Rig Complex,0.02966544,29763383,5038168.0
+beets-staked-sonic,sts,Beets Staked Sonic,0.145756,29722571,1201139.0
+bertram-the-pomeranian,bert,Bertram The Pomeranian,0.03020401,29686526,3377573.0
+ageur,eura,EURA,1.16,29621094,38105.0
+empulser-enterprises,$cpt,Empulser Enterprises,0.295329,29534433,583007.0
+ika,ika,Ika,0.0097558,29531366,12313756.0
+uranus-4,uranus,Uranus,0.292309,29401867,3952044.0
+zircuit,zrc,Zircuit,0.01333069,29371185,9593090.0
+caliber,cal50,Caliber,0.292056,29205923,6769.98
+avail,avail,Avail,0.00818165,29174556,3267623.0
+templar,sn3,τemplar,8.98,29123651,105952.0
+alethea-artificial-liquid-intelligence-token,ali,Artificial Liquid Intelligence,0.0031878,29083939,878149.0
+saga-2,saga,Saga,0.090178,28935533,10623458.0
